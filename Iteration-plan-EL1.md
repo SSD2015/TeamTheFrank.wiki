@@ -1,4 +1,4 @@
-#Iteration plan of EL1
+#Planned Tasks
 - Learn how to use Play framework and Heroku.
 - Learn how to write HTML and use a database.
 - Set up the project and it is online on Heroku.
